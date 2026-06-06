@@ -1,0 +1,5 @@
+{
+    "default": "Hi {name},\n\nThank you for your email about '{subject}'. I'll get back to you soon.\n\nBest regards",
+    "meeting": "Hi {name},\n\nThanks for the meeting request. I'll check my calendar and confirm shortly.\n\nBest regards",
+    "urgent": "Hi {name},\n\nI've received your urgent message. I'll respond as quickly as possible.\n\nBest regards"
+}

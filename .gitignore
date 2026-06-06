@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Logs and memory
+decision_log.txt
+data/memory.json
+data/logs.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (if you have one)
+venv/
